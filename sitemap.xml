@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Replace https://yourdomain.com with your actual live domain before submitting in GSC -->
+  <!-- Replace https://pulsecraft.vercel.app.com with your actual live domain before submitting in GSC -->
   <url>
     <loc>https://pulsecraft.vercel.app/</loc>
     <lastmod>2026-12-12</lastmod>
